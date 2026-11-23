@@ -6,14 +6,14 @@ Full-scale online platform for Sausage Therapy / Therapy Sausages. Led by Emily 
 
 **Repo:** https://github.com/forevermore63/sausage-therapy-empire
 
-## Status: Tremendous Expansion — 22 November 2026
+## Status: Tremendous Expansion — 24 November 2026
 
 Three brand-new online elements pushed to main. Vercel deploys from this branch.
 
-- **VisualForge** (`/visualforge`) — Dachshund & farm stock/visual monetization engine. $49/month. Metadata packs, variant systems, upload guides. $12 to dog welfare.
-- **TherapyForge** (`/therapyforge`) — Professional animal-assisted therapy training and certification path. $97/month or $997 lifetime. Systems for therapists and NDIS providers. Giving-first.
-- **Free Pack Wisdom** (`/freepackwisdom`) — Free lead magnet guide. Practical insights from the pack. Feeds the full empire funnels.
+- **PackCircle** (`/packcircle`) — Exclusive monthly membership. Priority booking, weekly virtual presence drops, private insights. $39/month. $10 to dog welfare.
+- **RetreatForge** (`/retreatforge`) — Virtual multi-day or farm healing retreats with the pack. From $297. Structured deep work. Giving-first.
+- **MerchForge** (`/merchforge`) — Wiener Coasters, collars and physical healing merch. From $29. Tangible products that fund the empire.
 
-Previous layer remains live: TrueSummit, TremendousBeacon, PackDawn, TrueApex, TremendousCrown, PackPhoenix, TrueForge and the full empire.
+Previous layers remain live: VisualForge, TherapyForge, Free Pack Wisdom, Aether, Helix and the full empire.
 
 Holds save on the device until Stripe payment links are attached. Giving-first. From true to tremendous.
