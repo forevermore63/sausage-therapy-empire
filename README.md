@@ -6,14 +6,14 @@ Full-scale online platform for Sausage Therapy / Therapy Sausages. Led by Emily 
 
 **Repo:** https://github.com/forevermore63/sausage-therapy-empire
 
-## Status: Tremendous Expansion — 24 November 2026
+## Status: Tremendous Expansion — 26 November 2026
 
 Three brand-new online elements pushed to main. Vercel deploys from this branch.
 
-- **PackCircle** (`/packcircle`) — Exclusive monthly membership. Priority booking, weekly virtual presence drops, private insights. $39/month. $10 to dog welfare.
-- **RetreatForge** (`/retreatforge`) — Virtual multi-day or farm healing retreats with the pack. From $297. Structured deep work. Giving-first.
-- **MerchForge** (`/merchforge`) — Wiener Coasters, collars and physical healing merch. From $29. Tangible products that fund the empire.
+- **WisdomForge** (`/wisdomforge`) — Complete therapy empire academy. Lifetime access from $497 or monthly $39. Structured modules on animal-assisted practice, NDIS pathways, detection awareness and resilience systems. Giving-first.
+- **LedgerForge** (`/ledgerforge`) — Live impact ledger and sponsorship engine. Sponsor hours, free sessions or ongoing welfare. Fully transparent. Compounds free places and dog care.
+- **SparkForge** (`/sparkforge`) — Free daily 7-minute presence sparks. Streak engine that converts insight into real sessions, memberships and sponsorship. Giving-first.
 
-Previous layers remain live: VisualForge, TherapyForge, Free Pack Wisdom, Aether, Helix and the full empire.
+Previous layers remain live: PackCircle, RetreatForge, MerchForge, VisualForge, TherapyForge, Free Pack Wisdom, Aether, Helix and the full empire.
 
 Holds save on the device until Stripe payment links are attached. Giving-first. From true to tremendous.

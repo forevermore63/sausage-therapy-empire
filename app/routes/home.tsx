@@ -7,7 +7,7 @@ export function meta({}: Route.MetaArgs) {
     {
       name: "description",
       content:
-        "Real dachshund therapy • Gold Coast, Noosa & Forevermore Farm. From true to tremendous: PackCircle, RetreatForge, MerchForge and the full live empire. NDIS-friendly. Giving-first.",
+        "Real dachshund therapy • Gold Coast, Noosa & Forevermore Farm. From true to tremendous: WisdomForge, LedgerForge, SparkForge and the full live empire. NDIS-friendly. Giving-first.",
     },
   ];
 }
@@ -27,7 +27,7 @@ export default function Home() {
       <section className="hero-gradient text-white py-20 px-4 text-center">
         <div className="max-w-4xl mx-auto">
           <h1 className="text-5xl md:text-6xl font-bold mb-4">Healing Hearts<br />with Every Wag</h1>
-          <p className="text-xl opacity-95 mb-6">Led by Emily Blue Richards.<br />From true to tremendous: PackCircle, RetreatForge, MerchForge and the full live empire.<br />NDIS-friendly. Giving-first.</p>
+          <p className="text-xl opacity-95 mb-6">Led by Emily Blue Richards.<br />From true to tremendous: WisdomForge, LedgerForge, SparkForge and the full live empire.<br />NDIS-friendly. Giving-first.</p>
           <div className="flex flex-wrap justify-center gap-4 text-lg font-semibold">
             <div>247+ Hearts Healed</div>
             <div>$18.4k Given Back to Dogs</div>
@@ -39,34 +39,34 @@ export default function Home() {
 
       <section className="py-16 px-4 bg-[#fdf6e3]">
         <div className="max-w-5xl mx-auto">
-          <h2 className="text-3xl font-bold text-center text-[#2d5016] mb-10">Brand New — 24 November 2026 True to Tremendous</h2>
+          <h2 className="text-3xl font-bold text-center text-[#2d5016] mb-10">Brand New — 26 November 2026 True to Tremendous</h2>
           <div className="grid md:grid-cols-3 gap-6">
             <div className="bg-white rounded-2xl p-6 shadow border border-[#c45c26]/10 text-center card-hover">
-              <p className="text-4xl mb-3">🌀</p>
-              <h3 className="text-2xl font-bold text-[#c45c26]">PackCircle</h3>
-              <p className="text-sm text-gray-700 my-2">Exclusive monthly membership. Priority booking + virtual presence. $39/month. $10 to the dogs.</p>
-              <Link to="/packcircle" className="inline-block bg-[#c45c26] text-white px-5 py-2 rounded-full text-sm font-semibold">Enter PackCircle →</Link>
+              <p className="text-4xl mb-3">📚</p>
+              <h3 className="text-2xl font-bold text-[#c45c26]">WisdomForge</h3>
+              <p className="text-sm text-gray-700 my-2">Complete therapy empire academy. Lifetime or monthly. From $39. $120+ to the dogs.</p>
+              <Link to="/wisdomforge" className="inline-block bg-[#c45c26] text-white px-5 py-2 rounded-full text-sm font-semibold">Enter WisdomForge →</Link>
             </div>
             <div className="bg-white rounded-2xl p-6 shadow border border-[#c45c26]/10 text-center card-hover">
-              <p className="text-4xl mb-3">🏕️</p>
-              <h3 className="text-2xl font-bold text-[#c45c26]">RetreatForge</h3>
-              <p className="text-sm text-gray-700 my-2">Virtual & farm healing retreats with the pack. From $297. Deep work systems. Giving-first.</p>
-              <Link to="/retreatforge" className="inline-block bg-[#c45c26] text-white px-5 py-2 rounded-full text-sm font-semibold">Enter RetreatForge →</Link>
+              <p className="text-4xl mb-3">📒</p>
+              <h3 className="text-2xl font-bold text-[#c45c26]">LedgerForge</h3>
+              <p className="text-sm text-gray-700 my-2">Live impact ledger + sponsorship engine. Fund hours, sessions and welfare.</p>
+              <Link to="/ledgerforge" className="inline-block bg-[#c45c26] text-white px-5 py-2 rounded-full text-sm font-semibold">Open LedgerForge →</Link>
             </div>
             <div className="bg-white rounded-2xl p-6 shadow border border-[#c45c26]/10 text-center card-hover">
-              <p className="text-4xl mb-3">🥤</p>
-              <h3 className="text-2xl font-bold text-[#c45c26]">MerchForge</h3>
-              <p className="text-sm text-gray-700 my-2">Wiener Coasters & physical pack merch. From $29. Tangible support for the empire.</p>
-              <Link to="/merchforge" className="inline-block bg-[#c45c26] text-white px-5 py-2 rounded-full text-sm font-semibold">Enter MerchForge →</Link>
+              <p className="text-4xl mb-3">✨</p>
+              <h3 className="text-2xl font-bold text-[#c45c26]">SparkForge</h3>
+              <p className="text-sm text-gray-700 my-2">Free daily 7-minute presence sparks. Streak engine that converts to real healing.</p>
+              <Link to="/sparkforge" className="inline-block bg-[#c45c26] text-white px-5 py-2 rounded-full text-sm font-semibold">Start Sparking →</Link>
             </div>
           </div>
         </div>
       </section>
 
       <section className="py-12 px-4 text-center">
-        <Link to="/visualforge" className="text-[#c45c26] underline mx-3">VisualForge</Link>
-        <Link to="/therapyforge" className="text-[#c45c26] underline mx-3">TherapyForge</Link>
-        <Link to="/freepackwisdom" className="text-[#c45c26] underline mx-3">Free Pack Wisdom</Link>
+        <Link to="/packcircle" className="text-[#c45c26] underline mx-3">PackCircle</Link>
+        <Link to="/retreatforge" className="text-[#c45c26] underline mx-3">RetreatForge</Link>
+        <Link to="/merchforge" className="text-[#c45c26] underline mx-3">MerchForge</Link>
         <Link to="/book" className="text-[#c45c26] underline mx-3">Book a Session</Link>
         <Link to="/farm" className="text-[#c45c26] underline mx-3">Forevermore Farm</Link>
       </section>
