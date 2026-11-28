@@ -7,7 +7,7 @@ export function meta({}: Route.MetaArgs) {
     {
       name: "description",
       content:
-        "Real dachshund therapy • Gold Coast, Noosa & Forevermore Farm. From true to tremendous: DetectionForge, LegacyForge, PackLive and the full live empire. NDIS-friendly. Giving-first.",
+        "Real dachshund therapy • Gold Coast, Noosa & Forevermore Farm. From true to tremendous: ResonanceForge, OrbitForge, DetectionForge and the full live empire. NDIS-friendly. Giving-first.",
     },
   ];
 }
@@ -27,7 +27,7 @@ export default function Home() {
       <section className="hero-gradient text-white py-20 px-4 text-center">
         <div className="max-w-4xl mx-auto">
           <h1 className="text-5xl md:text-6xl font-bold mb-4">Healing Hearts<br />with Every Wag</h1>
-          <p className="text-xl opacity-95 mb-6">Led by Emily Blue Richards.<br />From true to tremendous: DetectionForge, LegacyForge, PackLive and the full live empire.<br />NDIS-friendly. Giving-first.</p>
+          <p className="text-xl opacity-95 mb-6">Led by Emily Blue Richards.<br />From true to tremendous: ResonanceForge, OrbitForge, DetectionForge and the full live empire.<br />NDIS-friendly. Giving-first.</p>
           <div className="flex flex-wrap justify-center gap-4 text-lg font-semibold">
             <div>247+ Hearts Healed</div>
             <div>$18.4k Given Back to Dogs</div>
@@ -39,24 +39,38 @@ export default function Home() {
 
       <section className="py-16 px-4 bg-[#fdf6e3]">
         <div className="max-w-5xl mx-auto">
-          <h2 className="text-3xl font-bold text-center text-[#2d5016] mb-10">Brand New — 27 November 2026 True to Tremendous</h2>
-          <div className="grid md:grid-cols-3 gap-6">
+          <h2 className="text-3xl font-bold text-center text-[#2d5016] mb-10">Brand New — 29 November 2026 True to Tremendous</h2>
+          <div className="grid md:grid-cols-2 gap-6">
+            <div className="bg-white rounded-2xl p-6 shadow border border-[#c45c26]/10 text-center card-hover">
+              <p className="text-4xl mb-3">🎵</p>
+              <h3 className="text-2xl font-bold text-[#c45c26]">ResonanceForge</h3>
+              <p className="text-sm text-gray-700 my-2">Pack presence audio library. Lifetime from $147. Guided calm and awareness frequencies. $40+ to the dogs.</p>
+              <Link to="/resonanceforge" className="inline-block bg-[#c45c26] text-white px-5 py-2 rounded-full text-sm font-semibold">Enter ResonanceForge →</Link>
+            </div>
+            <div className="bg-white rounded-2xl p-6 shadow border border-[#c45c26]/10 text-center card-hover">
+              <p className="text-4xl mb-3">🌍</p>
+              <h3 className="text-2xl font-bold text-[#c45c26]">OrbitForge</h3>
+              <p className="text-sm text-gray-700 my-2">Compounding presence membership. From $97/month. Daily, weekly and monthly orbit. $25+ to the dogs.</p>
+              <Link to="/orbitforge" className="inline-block bg-[#c45c26] text-white px-5 py-2 rounded-full text-sm font-semibold">Enter OrbitForge →</Link>
+            </div>
+          </div>
+          <div className="grid md:grid-cols-3 gap-6 mt-8">
             <div className="bg-white rounded-2xl p-6 shadow border border-[#c45c26]/10 text-center card-hover">
               <p className="text-4xl mb-3">🔍</p>
               <h3 className="text-2xl font-bold text-[#c45c26]">DetectionForge</h3>
-              <p className="text-sm text-gray-700 my-2">Mould & detection awareness academy. Lifetime from $297. Unique pack gift systems. $80+ to the dogs.</p>
+              <p className="text-sm text-gray-700 my-2">Mould & detection awareness academy. Lifetime from $297.</p>
               <Link to="/detectionforge" className="inline-block bg-[#c45c26] text-white px-5 py-2 rounded-full text-sm font-semibold">Enter DetectionForge →</Link>
             </div>
             <div className="bg-white rounded-2xl p-6 shadow border border-[#c45c26]/10 text-center card-hover">
               <p className="text-4xl mb-3">🏛️</p>
               <h3 className="text-2xl font-bold text-[#c45c26]">LegacyForge</h3>
-              <p className="text-sm text-gray-700 my-2">High-ticket multi-year sponsorships and permanent giving. From $997. Fund free places forever.</p>
+              <p className="text-sm text-gray-700 my-2">High-ticket multi-year sponsorships. From $997.</p>
               <Link to="/legacyforge" className="inline-block bg-[#c45c26] text-white px-5 py-2 rounded-full text-sm font-semibold">Forge Legacy →</Link>
             </div>
             <div className="bg-white rounded-2xl p-6 shadow border border-[#c45c26]/10 text-center card-hover">
               <p className="text-4xl mb-3">📺</p>
               <h3 className="text-2xl font-bold text-[#c45c26]">PackLive</h3>
-              <p className="text-sm text-gray-700 my-2">Weekly live virtual presence with the pack. From $49/month. Real-time calm anywhere.</p>
+              <p className="text-sm text-gray-700 my-2">Weekly live virtual presence. From $49/month.</p>
               <Link to="/packlive" className="inline-block bg-[#c45c26] text-white px-5 py-2 rounded-full text-sm font-semibold">Join PackLive →</Link>
             </div>
           </div>
