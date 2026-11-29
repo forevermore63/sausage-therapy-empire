@@ -6,13 +6,13 @@ Full-scale online platform for Sausage Therapy / Therapy Sausages. Led by Emily 
 
 **Repo:** https://github.com/forevermore63/sausage-therapy-empire
 
-## Status: Tremendous Expansion — 29 November 2026
+## Status: Tremendous Expansion — 30 November 2026
 
 Two brand-new online elements pushed to main. Vercel deploys from this branch.
 
-- **ResonanceForge** (`/resonanceforge`) — Pack presence audio library. Lifetime from $147 or monthly $19. Guided calm, awareness frequencies and soft drops. Giving-first.
-- **OrbitForge** (`/orbitforge`) — Compounding presence membership. From $97/month or annual $897. Daily micro, weekly live, monthly deep. Giving-first.
+- **TreasuryForge** (`/treasuryforge`) — Live perpetual revenue & CommBank payout dashboard. $47/month or $397 lifetime. Giving-first.
+- **SovereignForge** (`/sovereignforge`) — High-ticket 12-month empire operator pathway. From $2,997. Giving-first.
 
-Previous layers remain live: DetectionForge, LegacyForge, PackLive, WisdomForge, LedgerForge, SparkForge, PackCircle, RetreatForge, MerchForge, VisualForge, TherapyForge, Free Pack Wisdom, Aether, Helix, Nimbus and the full empire.
+Previous layers remain live: ResonanceForge, OrbitForge, DetectionForge, LegacyForge, PackLive, WisdomForge, LedgerForge, SparkForge, PackCircle, RetreatForge, MerchForge, VisualForge, TherapyForge, Free Pack Wisdom, Aether, Helix, Nimbus and the full empire.
 
 Holds save on the device until Stripe payment links are attached. Giving-first. From true to tremendous.
