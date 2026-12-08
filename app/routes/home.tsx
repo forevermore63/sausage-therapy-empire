@@ -7,7 +7,7 @@ export function meta({}: Route.MetaArgs) {
     {
       name: "description",
       content:
-        "Real dachshund therapy • Gold Coast, Noosa & Forevermore Farm. From true to tremendous: PulseForge, BeaconForge, TideForge and the full live empire. NDIS-friendly. Giving-first.",
+        "Real dachshund therapy • Gold Coast, Noosa & Forevermore Farm. From true to tremendous: InfinityForge, MomentumForge, AbundanceForge and the full live empire. NDIS-friendly. Giving-first.",
     },
   ];
 }
@@ -27,7 +27,7 @@ export default function Home() {
       <section className="hero-gradient text-white py-20 px-4 text-center">
         <div className="max-w-4xl mx-auto">
           <h1 className="text-5xl md:text-6xl font-bold mb-4">Healing Hearts<br />with Every Wag</h1>
-          <p className="text-xl opacity-95 mb-6">Led by Emily Blue Richards.<br />From true to tremendous: PulseForge, BeaconForge, TideForge and the full live empire.<br />NDIS-friendly. Giving-first.</p>
+          <p className="text-xl opacity-95 mb-6">Led by Emily Blue Richards.<br />From true to tremendous: InfinityForge, MomentumForge, AbundanceForge and the full live empire.<br />NDIS-friendly. Giving-first.</p>
           <div className="flex flex-wrap justify-center gap-4 text-lg font-semibold">
             <div>247+ Hearts Healed</div>
             <div>$18.4k Given Back to Dogs</div>
@@ -39,8 +39,28 @@ export default function Home() {
 
       <section className="py-16 px-4 bg-[#fdf6e3]">
         <div className="max-w-5xl mx-auto">
-          <h2 className="text-3xl font-bold text-center text-[#2d5016] mb-10">Brand New — 8 December 2026 True to Tremendous</h2>
-          <div className="grid md:grid-cols-2 gap-6">
+          <h2 className="text-3xl font-bold text-center text-[#2d5016] mb-10">Brand New — 9 December 2026 True to Tremendous</h2>
+          <div className="grid md:grid-cols-3 gap-6">
+            <div className="bg-white rounded-2xl p-6 shadow border border-[#c45c26]/10 text-center card-hover">
+              <p className="text-4xl mb-3">∞</p>
+              <h3 className="text-2xl font-bold text-[#c45c26]">InfinityForge</h3>
+              <p className="text-sm text-gray-700 my-2">Infinite compounding of free methods into constant CommBank inflows. $38/month or $257 lifetime. $9+ to the dogs.</p>
+              <Link to="/infinityforge" className="inline-block bg-[#c45c26] text-white px-5 py-2 rounded-full text-sm font-semibold">Enter InfinityForge →</Link>
+            </div>
+            <div className="bg-white rounded-2xl p-6 shadow border border-[#c45c26]/10 text-center card-hover">
+              <p className="text-4xl mb-3">🚀</p>
+              <h3 className="text-2xl font-bold text-[#c45c26]">MomentumForge</h3>
+              <p className="text-sm text-gray-700 my-2">Unstoppable momentum of free methods into constant CommBank inflows. $32/month or $217 lifetime. $7+ to the dogs.</p>
+              <Link to="/momentumforge" className="inline-block bg-[#c45c26] text-white px-5 py-2 rounded-full text-sm font-semibold">Enter MomentumForge →</Link>
+            </div>
+            <div className="bg-white rounded-2xl p-6 shadow border border-[#c45c26]/10 text-center card-hover">
+              <p className="text-4xl mb-3">🌾</p>
+              <h3 className="text-2xl font-bold text-[#c45c26]">AbundanceForge</h3>
+              <p className="text-sm text-gray-700 my-2">Overflowing free methods into constant CommBank inflows. $35/month or $237 lifetime. $8+ to the dogs.</p>
+              <Link to="/abundanceforge" className="inline-block bg-[#c45c26] text-white px-5 py-2 rounded-full text-sm font-semibold">Enter AbundanceForge →</Link>
+            </div>
+          </div>
+          <div className="grid md:grid-cols-2 gap-6 mt-8">
             <div className="bg-white rounded-2xl p-6 shadow border border-[#c45c26]/10 text-center card-hover">
               <p className="text-4xl mb-3">💓</p>
               <h3 className="text-2xl font-bold text-[#c45c26]">PulseForge</h3>
