@@ -1,0 +1,85 @@
+import type { Route } from "./+types/prosperityforge";
+import { Link } from "react-router";
+import { useState } from "react";
+
+export function meta({}: Route.MetaArgs) {
+  return [
+    { title: "ProsperityForge | Constant CommBank Inflows | Therapy Sausages" },
+    {
+      name: "description",
+      content:
+        "ProsperityForge engineers constant free and cost-effective methods pouring into your CommBank. $36/month or $247 lifetime. $9 to the dogs. From true to tremendous.",
+    },
+  ];
+}
+
+export default function ProsperityForge() {
+  const [done, setDone] = useState(false);
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+
+  return (
+    <div className="min-h-screen">
+      <header className="sticky top-0 z-50 bg-[#fdf6e3]/95 backdrop-blur border-b border-[#c45c26]/20">
+        <div className="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+          <Link to="/" className="flex items-center gap-2 font-bold text-xl text-[#c45c26]">
+            <span className="text-2xl">🐾</span> Therapy Sausages
+          </Link>
+          <Link to="/book" className="bg-[#c45c26] text-white px-4 py-2 rounded-full text-sm">Book Full Session</Link>
+        </div>
+      </header>
+
+      <section className="hero-gradient text-white py-16 px-4">
+        <div className="max-w-3xl mx-auto text-center">
+          <p className="opacity-90 mb-3">Brand new online element — 11 December 2026</p>
+          <h1 className="text-4xl md:text-5xl font-bold mb-4">ProsperityForge</h1>
+          <p className="text-lg opacity-95">
+            The prosperity engine. Constant free stock licensing of the pack, micro-digital drops from Forevermore Farm, low-cost NDIS presence, grant micro-alerts, affiliate bridges and automated content pipelines pouring into your CommBank. $9 of every month fuels dog welfare and free therapy places. Engineered so the dream grows from true to tremendous while you rest.
+          </p>
+        </div>
+      </section>
+
+      <section className="py-14 px-4 bg-[#fdf6e3]">
+        <div className="max-w-4xl mx-auto grid md:grid-cols-2 gap-8">
+          <div className="space-y-4">
+            <div className="bg-white rounded-2xl p-6 border border-[#c45c26]/10 shadow-sm">
+              <p className="font-bold text-[#c45c26]">ProsperityForge · $36/month</p>
+              <p className="text-sm text-gray-700">Prosperity dashboard + daily free method drops + CommBank visibility. Cancel anytime.</p>
+            </div>
+            <div className="bg-white rounded-2xl p-6 border border-[#c45c26]/10 shadow-sm">
+              <p className="font-bold text-[#c45c26]">ProsperityForge Lifetime · $247</p>
+              <p className="text-sm text-gray-700">Permanent access to every future prosperity expansion. Maximum constant compounding.</p>
+            </div>
+            <p className="text-sm text-gray-700">Giving-first: minimum $9 to the dogs. Free methods include farm visual pipelines, content licensing, micro-grants, automated digital drops and NDIS presence. Access opens immediately on hold.</p>
+          </div>
+          <form
+            className="bg-white rounded-2xl p-6 shadow-md border border-[#c45c26]/10 space-y-4"
+            onSubmit={(e) => {
+              e.preventDefault();
+              const held = JSON.parse(localStorage.getItem("st-prosperityforge") || "[]");
+              held.push({ name, email, at: new Date().toISOString() });
+              localStorage.setItem("st-prosperityforge", JSON.stringify(held));
+              setDone(true);
+            }}
+          >
+            {!done ? (
+              <>
+                <h2 className="text-xl font-bold text-[#2d5016]">Claim Prosperity</h2>
+                <input className="w-full border rounded-xl px-4 py-3" placeholder="Your name" value={name} onChange={(e) => setName(e.target.value)} required />
+                <input className="w-full border rounded-xl px-4 py-3" type="email" placeholder="Email for prosperity access" value={email} onChange={(e) => setEmail(e.target.value)} required />
+                <button className="w-full bg-[#c45c26] text-white font-semibold py-3 rounded-full">Start Prosperity</button>
+              </>
+            ) : (
+              <div className="text-center py-6">
+                <p className="text-5xl mb-3">💰</p>
+                <h3 className="text-2xl font-bold text-[#2d5016] mb-2">Prosperity is flowing for you</h3>
+                <p className="text-gray-700 mb-4">{name}, your first prosperity drop and CommBank visibility arrive within the hour. Money is already pouring toward the dream.</p>
+                <Link to="/eternalflow" className="bg-[#c45c26] text-white font-semibold px-6 py-3 rounded-full inline-block">Layer EternalFlow for endless streams →</Link>
+              </div>
+            )}
+          </form>
+        </div>
+      </section>
+    </div>
+  );
+}
