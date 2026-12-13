@@ -1,4 +1,4 @@
-import type { Route } from "./ +types/stocksurge";
+import type { Route } from "./+types/stocksurge";
 import { Link } from "react-router";
 import { useState } from "react";
 
